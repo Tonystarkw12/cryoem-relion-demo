@@ -1,0 +1,23 @@
+name: relion-demo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # RELION核心
+  - relion>=5.0
+
+  # 依赖库
+  - fftw
+  - openmpi
+
+  # Python工具（可选，用于可视化）
+  - python=3.9
+  - numpy
+  - matplotlib
+  - pandas
+
+  # 其他工具
+  - wget
+  - tar
+
+  # 注：GPU驱动需要系统级安装，conda无法提供

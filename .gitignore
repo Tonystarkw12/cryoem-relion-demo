@@ -1,0 +1,43 @@
+# 数据文件（太大，不应提交到git）
+data/
+*.tar
+*.tar.gz
+
+# RELION项目文件（运行时生成）
+project/
+*.star
+*.mrc
+*.mrcs
+
+# 日志文件
+logs/
+*.log
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Conda环境
+.env/
+conda_env/
+
+# 临时文件
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 编辑器备份
+*.bak
+*.backup
+
+# 结果文件（可选，如需提交可注释掉）
+# results_bundle/
